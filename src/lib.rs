@@ -77,7 +77,6 @@ impl Contract {
     }
 }
 
-#[derive(NearSchema)]
 #[near(serializers = [json])]
 pub struct AnchorRecordJson {
     pub zcash_height: u64,
